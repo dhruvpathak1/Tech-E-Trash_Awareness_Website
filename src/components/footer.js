@@ -1,7 +1,7 @@
 import React from "react"
 import footerStyles from "./footer.module.scss"
 import { Container, Row, Col } from "reactstrap"
-import logo from "../images/logo_dark.png"
+import logo from "../images/logos/logo_dark.png"
 import { FaLinkedin,FaGithub,FaRecycle,FaLeaf, FaGlobeAsia } from 'react-icons/fa';
 import NavCard from "./navCards"
 const Footer = props => {
@@ -18,13 +18,13 @@ const Footer = props => {
       </Col>
       <Col sm={6} md={2}>
         <NavCard title="Journey of a Device" page="/journey" />
-      </Col>      
+      </Col>
       <Col sm={6} md={2}>
         <NavCard title="Impact of E-Waste" page="/impact" />
       </Col>
       <Col sm={6} md={2}>
         <NavCard title="About Us" page="/about" />
-      </Col> 
+      </Col>
       <Col xs={1}></Col>
     </Row>
 
@@ -63,14 +63,14 @@ const Footer = props => {
 
           <a target="_blank" className={footerStyles.logolink} href="https://github.com/shivansh818"><FaGithub className={footerStyles.logo}/></a>
           <a target="_blank" className={footerStyles.logolink} href="https://www.linkedin.com/in/shivansh-sharma-76221a1a9/"><FaLinkedin className={footerStyles.logo}/></a>
-      
 
-          <h4 className={footerStyles.h4link}><a target="_blank" className={footerStyles.link} href="https://shreythapar.herokuapp.com">Shrey Thapar</a></h4> 
+
+          <h4 className={footerStyles.h4link}><a target="_blank" className={footerStyles.link} href="https://shreythapar.herokuapp.com">Shrey Thapar</a></h4>
 
           <a target="_blank" className={footerStyles.logolink} href="https://github.com/shreythapar"><FaGithub className={footerStyles.logo}/></a>
           <a target="_blank" className={footerStyles.logolink} href="https://www.linkedin.com/in/shrey-thapar-2993051a0/"><FaLinkedin className={footerStyles.logo}/></a>
 
-          <h4 className={footerStyles.h4link}><a target="_blank" className={footerStyles.link} href="https://pathakdhruv.herokuapp.com">Dhruv Pathak</a></h4>  
+          <h4 className={footerStyles.h4link}><a target="_blank" className={footerStyles.link} href="https://pathakdhruv.herokuapp.com">Dhruv Pathak</a></h4>
 
           <a target="_blank" className={footerStyles.logolink} href="https://github.com/dhruvpathak1"><FaGithub className={footerStyles.logo}/></a>
           <a target="_blank" className={footerStyles.logolink} href="https://www.linkedin.com/in/dhruv-pathak-6ab0a916a/"><FaLinkedin className={footerStyles.logo}/></a>
