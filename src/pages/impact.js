@@ -1,22 +1,22 @@
 import React from "react"
 import Layout from "../components/layout"
 import impactStyles from "../styles/impact.module.scss"
-import img1 from "../images/1a.jpg"
-import img2 from "../images/1b.jpg"
-import img3 from "../images/1c.jpg"
-import img4 from "../images/1d.jpg"
-import img5 from "../images/1e.jpg"
-import img6 from "../images/1f.jpg"
-import img7 from "../images/1g.jpg"
-import img8 from "../images/1h.jpg"
-import img9 from "../images/1i.jpg"
+import img1 from "../images/infographics/1a.jpg"
+import img2 from "../images/infographics/1b.jpg"
+import img3 from "../images/infographics/1c.jpg"
+import img4 from "../images/infographics/1d.jpg"
+import img5 from "../images/infographics/1e.jpg"
+import img6 from "../images/infographics/1f.jpg"
+import img7 from "../images/infographics/1g.jpg"
+import img8 from "../images/infographics/1h.jpg"
+import img9 from "../images/infographics/1i.jpg"
 import { Helmet } from "react-helmet"
 
 const ImpactPage = () => {
     return(
     <Layout>
         <Helmet title="Tech-E | Impact of E-Waste" defer={false} />
-        <div className={impactStyles.title}>       
+        <div className={impactStyles.title}>
         </div>
 
         <div className={impactStyles.body}>

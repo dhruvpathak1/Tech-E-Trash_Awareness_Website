@@ -2,11 +2,11 @@ import React from "react"
 import Layout from "../components/layout"
 import aboutStyles from "../styles/about.module.scss"
 import { Container, Col, Row } from "reactstrap";
-import dhruv from "../images/2.jpg"
-import shrey from "../images/3.png"
-import shivi from "../images/1.jpeg"
+import dhruv from "../images/team/2.jpg"
+import shrey from "../images/team/3.png"
+import shivi from "../images/team/1.jpeg"
 import Caro from "../components/carousel"
-import img11 from "../images/a10.jpg"
+import img11 from "../images/carousel/a10.jpg"
 import { Helmet } from "react-helmet"
 
 const AboutPage = () => {
@@ -59,7 +59,7 @@ const AboutPage = () => {
                     <p className={aboutStyles.ppl}>- a inventive, energetic student and a cosmos admirer.</p>
                 </Col>
                 <Col sm={0} md={2}></Col>
-            </Row>   
+            </Row>
             <br />
             <hr  className={aboutStyles.hr} />
             <Row>
@@ -76,7 +76,7 @@ const AboutPage = () => {
                     <p className={aboutStyles.ppl}>- a goal-oriented, passionate student and a sports enthusiast.</p>
                 </Col>
                 <Col sm={0} md={2}></Col>
-            </Row>  
+            </Row>
             <hr  className={aboutStyles.hr}/>
             <Row>
                 <Col xs={12} md={6}>
@@ -89,20 +89,20 @@ const AboutPage = () => {
                     <p className={aboutStyles.ppl}>- a creative,hardworking student and a tech geek.</p>
                 </Col>
                 <Col sm={0} md={2}></Col>
-            </Row>   
+            </Row>
              <br />
 
                 <br />
                 <div className={aboutStyles.team1}>
                     <h1 className={aboutStyles.teamhead}>Working for our E-FUTURE</h1>
                 </div>
- 
+
             </Container>
-            
+
             <div className={aboutStyles.caro}>
                 <h1 className={aboutStyles.poster}>Here are a few E-Waste Banners and Posters</h1>
                 <Caro></Caro>
-            </div>  
+            </div>
 
         </Layout>
     )

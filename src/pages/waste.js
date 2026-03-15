@@ -2,8 +2,8 @@ import React from "react"
 import Layout from "../components/layout"
 import { Container, Row , Col, Button, CardTitle, CardBody,Card } from "reactstrap";
 import wasteStyles from "../styles/waste.module.scss";
-import img1 from "../images/e1.webp";
-import img2 from "../images/e2.jpg";
+import img1 from "../images/content/e1.webp";
+import img2 from "../images/content/e2.jpg";
 import { Helmet } from "react-helmet"
 
 const SecondPage = () => {
@@ -23,7 +23,7 @@ function cat1() {
   var ewaste=""
 
   if(option==("Refrigerators")){
-    
+
     var facts=document.createTextNode("41.8m tonnes of so-called e-waste – mostly fridges and other domestic appliances at the end of their life – was dumped, the UN report said. That’s the equivalent of 1.15m heavy trucks, forming a line 23,000km (14,300 miles) long, according to the report, compiled by the United Nations University, the UN’s educational and research branch.")
     body.appendChild(facts)
     ewaste="Category: Major appliances"
@@ -37,14 +37,14 @@ function cat1() {
     ewaste="Category: Major appliances"
   }
 
-  
+
   else if(option==("Printers")){
 
     var facts=document.createTextNode("Printer cartridge or toner comprises of almost 12% of total e-waste produced in the whole world, bnigger than any other component by a tremondous margin!")
     body.appendChild(facts)
     ewaste="Category: Major appliances"
   }
-  
+
   else if(option==("Vacuum Cleaner")){
 
     var facts=document.createTextNode("The end-of-life stage for the main body of the vacuum cleaner: For metal waste, 95% recycling rate is observed, In the case of plastics (PVC, PP, ABS, POM and HPDE), plastic disposal data have been observed: 26% recycling, 36% incineration with energy recovery and 38% landfilling, For the cardboard packaging, the latest available packaging disposal data have been observed as follows: 84% recycling, 7% incineration with energy recovery and 9% landfilling.")
@@ -52,7 +52,7 @@ function cat1() {
     ewaste="Category: Small appliances"
   }
 
-  
+
   else if(option==("PC's")){
 
     var facts=document.createTextNode("Computer equipments account for almost 70 per cent of e-waste. Users discard old computer much faster than before. According to a study in May 2017, the volume of waste is growing at an estimated 21 per cent annually. This report predicts that by 2020, e-waste from old computers in India will increase by 500 per cent.")
@@ -60,7 +60,7 @@ function cat1() {
     ewaste="Category: Computer and Telecommunication"
   }
 
-  
+
   else if(option==("Laptops")){
 
     var facts=document.createTextNode("Recycling 1 million laptops saves the energy equivalent to the electricity used by 3,657 U.S. homes in a year. Cell phones and other electronic items contain high amounts of precious metals like gold or silver. Americans dump phones containing over $60 million in gold/silver every year.")
@@ -68,7 +68,7 @@ function cat1() {
     ewaste="Category: Computer and Telecommunication"
   }
 
-  
+
   else if(option==("Mobile Phones")){
 
     var facts=document.createTextNode(" For every one million cell phones that are recycled, the EPA states that 35,274 pounds of copper, 772 pounds of silver, 75 pounds of gold and 33 pounds of palladium can be recovered. Mobile phones have become a major chunk of the over 2 million metric tonnes of electronic waste (or e-waste) India generates annually.")
@@ -76,7 +76,7 @@ function cat1() {
     ewaste="Category: Computer and Telecommunication"
   }
 
-  
+
   else if(option==("Telephones")){
 
     var facts=document.createTextNode("Telephones have valuable material inside such as plastics, gold, silver and platinum. The most valuable material is gold, which is used in the phone circuit boards. Chargers contain copper, which is less valuable but is still reusable. By today’s method of strip mining, collecting one clean ounce of gold generates 79 tons of toxic waste, the equivalent of 39 cars stacked on top of each other. Recycling telephones reduces greenhouse gas emissions and conserves natural resources such as gold.")
@@ -84,7 +84,7 @@ function cat1() {
     ewaste="Category: Computer and Telecommunication"
   }
 
-  
+
   else if(option==("Musical Instruments")){
 
     var facts=document.createTextNode("Today’s digital instruments range from keyboards and electronic drums and guitars, to computing devices that create beats and sounds. As these instruments become more common, more musicians are looking for answers on how to dispose outdated or broken instruments or their separate parts. Sound generators are comprised of software programs that produce rhythms, chords and sounds with Musical Instrument Digital Interface, or MIDI, electronic commands. Like UI software, they are usually made up of computer chips or circuits, which can potentially be reused or taken to a scrap recycler. Amplifiers are made of wires, batteries and a circuit board — items that can potentially be recycled at your local recycling center.")
@@ -92,7 +92,7 @@ function cat1() {
     ewaste="Category: Consumer electronics"
   }
 
-  
+
   else if(option==("Wires")){
 
     var facts=document.createTextNode("From scrap cable and wires 3.7 million metric tons of aluminum, 0.86 million metric tons of copper were recovered.")
@@ -120,7 +120,7 @@ function cat1() {
     body.appendChild(facts)
     ewaste="Category: Computer and Telecommunication"
   }
-  
+
     else if(option==("Audio/Video Devices")){
 
     var facts=document.createTextNode("All types of audio and video cassette tapes can be recycled. This allows the recovery of valuable resources such as polycarbonate (a type of plastic) for reuse in the manufacture of new plastics products. It also diverts e-waste from landfill where it will persist indefinitely. The recycling process involves separating the various plastic components of these media, which is then granulated and recycled. The plastic cases are recycled with other plastics and the paper are given to paper recyclers for processing. The recovered plastics are used for manufacturing a wide variety of products.")
@@ -128,7 +128,7 @@ function cat1() {
     ewaste="Category: Consumer electronics"
   }
 
-  
+
   else if(option==("Drills/Saws")){
 
     var facts=document.createTextNode("Electrical and electronic equipment like drills and saws are made up of a wide variety of materials, many of which can be reused (for example, there’s enough steel in an iron to produce 13 steel cans). By recycling your old and unwanted electrical items, you’re doing your bit to help the environment by preventing potentially hazardous waste from entering landfill and causing soil and water contamination.")
@@ -143,7 +143,7 @@ function cat1() {
     ewaste="Category: Monitoring Devices"
   }
 
-  
+
     else if(option==("Light bulbs/Fluorescent tubes")){
 
     var facts=document.createTextNode("Recycling CFLs and other fluorescent bulbs allows reuse of the glass, metals and other materials that make up fluorescent lights. Virtually all components of a fluorescent bulb can be recycled.")
@@ -158,9 +158,9 @@ function cat1() {
 
  return <Layout>
         <Helmet title="Tech-E | Know Your Waste" defer={false} />
-      <div md={12} className={wasteStyles.ques}>     
+      <div md={12} className={wasteStyles.ques}>
       </div>
-      
+
     <Container fluid>
       <Row>
         <Col xs={12} md={12}>
@@ -184,14 +184,14 @@ function cat1() {
             <option value="Audio/Video Devices">Audio/Video Devices</option>
             <option value="Medical Equipment">Medical Equipment</option>
             <option value="Electronic toys/Models/Sports Equipment">Electronic toys/Models/Sports Equipment</option>
-            <option value="Light bulbs/Fluorescent tubes">Light bulbs/Fluorescent tubes</option>        
+            <option value="Light bulbs/Fluorescent tubes">Light bulbs/Fluorescent tubes</option>
           </select><br />
-                    <Button className={wasteStyles.button} onClick={cat1}>Search</Button> 
+                    <Button className={wasteStyles.button} onClick={cat1}>Search</Button>
         </div>
-          
+
         </Col>
       </Row>
-      </Container>  
+      </Container>
 
 
         <Container fluid>
@@ -224,7 +224,7 @@ function cat1() {
           </Col>
         </Row>
 
-        
+
         <Row className={wasteStyles.col1}>
           <Col xs={12} md={6}>
           <br />

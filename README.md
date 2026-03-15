@@ -1,43 +1,95 @@
-# **Tech-E Trash: A Comprehensive E-Waste Awareness Website**
+# Tech-E Trash: For the E-Future Ahead
 
+Tech-E Trash is a comprehensive web application designed to raise awareness about the global issue of electronic waste (e-waste) and promote responsible disposal practices. Developed as a web programming project, it provides an interactive platform to educate users on the environmental impact of discarded technology and helps them find local recycling centers.
 
+## 🌟 Key Features
 
-### **Project Description**
+- **Interactive E-Waste Information**:
+  - **Know Your Waste**: Get detailed information about specific electronic devices and their environmental impact.
+  - **Journey of a Device**: An animated timeline depicting the lifecycle of electronic products.
+  - **Impact of E-Waste**: Infographics and data-driven insights into the global e-waste crisis.
+- **Live E-Waste Tracker**: A real-time API integration showing the global tonnage of e-waste dumped.
+- **Recycler Locator**: Integration with Google My Maps API to display over 150 verified e-waste recycling locations across India.
+- **AI Chatbot**: An on-page assistant to help users navigate and answer common e-waste questions.
+- **Responsive Design**: Fully optimized for mobile, tablet, and desktop viewing.
 
-Tech-E Trash is a web programming project created to raise awareness about the increasing global issue of e-waste and promote responsible disposal practices. The website provides a user-friendly interface with multiple features to educate and assist users in tackling e-waste. The project’s motto is **"For the E-Future Ahead,"** emphasizing the need for responsible measures to prevent discarded technology from harming our planet.
+## 🛠 Technical Stack
 
+- **Frontend**: [Gatsby](https://www.gatsbyjs.com/) (React-based framework)
+- **Styling**: Sass/SCSS, Bootstrap, Reactstrap
+- **Backend**: PHP (for user authentication)
+- **Database**: MySQL (managed via phpMyAdmin)
+- **Deployment**: Heroku (original deployment)
 
+## 📁 Project Structure
 
-### **Technical Overview**
+```text
+.
+├── backend/          # PHP scripts for user authentication (signin, signup)
+├── docs/             # Project reports and documentation
+├── src/
+│   ├── components/   # Reusable React components
+│   ├── images/       # Organized asset directory (team, carousel, logos, backgrounds, content, infographics)
+│   ├── pages/        # Gatsby site pages (Home, About, Impact, Journey, Waste, etc.)
+│   └── styles/       # Global and component-specific styles
+├── static/           # Static assets like icons
+├── gatsby-config.js  # Gatsby configuration
+└── package.json      # Dependencies and scripts
+```
 
-The website was developed using the **ReactJS library** on the **NodeJS framework**. The development was specifically done on **Gatsby**, an open-source framework based on React. For deployment, the application uses **Heroku**. User sign-up and login functionalities are managed through a database built with **phpMyAdmin** and **mySQL**, and are connected to the website using **PHP**.
+## 🚀 Getting Started
 
+### Prerequisites
 
+- [Node.js](https://nodejs.org/) (v12 or higher recommended)
+- [npm](https://www.npmjs.com/)
+- A local PHP environment (e.g., XAMPP, WAMP) for backend features.
 
-### **Key Features**
+### Installation
 
-The website is designed with several modules to provide a rich and informative user experience:
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd tech-e-trash
+   ```
 
-* **Responsive Design**: The website is largely responsive and correctly adjusts for different screen sizes on mobile phones, tablets, and laptops.
-* **User Authentication**: The header includes a "User" button that opens a modal for users to sign up or log in.
-* **Live E-Waste Count**: The home page features an **API** that displays the real-time tons of e-waste being dumped globally.
-* **AI Chat Box**: An AI Chat Box is available on every page to assist first-time users. It provides answers to four general e-waste-related questions with correct answers, emojis, and images.
-* **Interactive E-Waste Information**:
-    * **Know Your Waste Page**: This page allows users to get information about an electronic device they select, including the detrimental effects it would have on the environment if not disposed of properly.
-    * **Journey of a Device Page**: This module uses a timeline animation that depicts the life of an electronic device and how it ends up in a waste land.
-    * **Impact of E-Waste Page**: This section uses various animated **infographics** to share alarming data about e-waste and suggest solutions.
-* **Google My Maps API**: A crucial feature is the use of the **Google My Maps API** to display over **150 real locations of e-waste recyclers in India**, helping users find the nearest disposal centers.
-* **Footer**: The footer contains navigation links, a properly working contact form, and links to the creators' personal websites, GitHub, and LinkedIn profiles.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
+### Running the Application
 
+- **Development Server**:
+  ```bash
+  npm run develop
+  ```
+  The site will be available at `http://localhost:8000`.
 
-### **Future Scope**
+- **Build for Production**:
+  ```bash
+  npm run build
+  ```
 
-The creators plan to continuously improve the website with more utilities and functionalities. Future enhancements include:
+- **Serve Production Build**:
+  ```bash
+  npm run serve
+  ```
 
-* **User Profile Section**: Developing a dedicated user profile section for a smoother user experience.
-* **Event Page**: Creating an event page to help NGOs gain attraction for their e-waste initiatives.
-* **E-Waste Pick-up Option**: Adding a convenient e-waste pick-up service for customers to further assist with proper disposal.
+- **Backend (PHP/MySQL)**:
+  Ensure your local server (like XAMPP) is running and the files in the `backend/` directory are accessible at `http://localhost/backend/`. You will need to set up a MySQL database named `somedatabasename` with a `signup` table as defined in the backend scripts.
 
-This project stands as a testament to using technology for a greater cause, aiming to make people aware of their responsibility towards the planet and helping them take action against the global e-waste problem.
+## 🤝 Contributors
 
+- **Shivansh Sharma**: Inventive student and cosmos admirer.
+- **Shrey Thapar**: Goal-oriented student and sports enthusiast.
+- **Dhruv Pathak**: Creative student and tech geek.
+
+## 🔮 Future Scope
+
+- **User Profiles**: Personalized dashboards for tracking individual recycling efforts.
+- **NGO Event Hub**: A platform for NGOs to promote e-waste collection drives.
+- **Pick-up Service**: Integration of a scheduled e-waste collection service.
+
+---
+*Created for a Greener Earth.*

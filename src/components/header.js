@@ -3,7 +3,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import headerStyles from "./header.module.scss"
 import ModalButton from "../components/modal";
 import { Container, Row, Col } from "reactstrap";
-import logo from "../images/logo_dark.png"
+import logo from "../images/logos/logo_dark.png"
 
 const Header = () => {
   return <div className={headerStyles.body}>
@@ -15,15 +15,15 @@ const Header = () => {
             <Col xs={8} md={11}>
               <img src={logo} height="40" width="50" alt="logo" />
             </Col>
-            
-            <Col xs={4} md={1} className={headerStyles.buttonCol}> 
-            
+
+            <Col xs={4} md={1} className={headerStyles.buttonCol}>
+
               <ModalButton buttonLabel="User" className={headerStyles.button} entryMessage="Cancel">
 
                   <div className={headerStyles.div2}>
-                  
+
                     <ModalButton buttonLabel="Sign Up" entryMessage="Sign Up"  className={headerStyles.button}>
-                    <form className={headerStyles.mainform} action="http://localhost/login/signup.php" method="post">  
+                    <form className={headerStyles.mainform} action="http://localhost/backend/signup.php" method="post">
 
                       <input className={headerStyles.form} type="text" placeholder="Username" name="username" required />
                       <br />
@@ -45,14 +45,14 @@ const Header = () => {
                     </form>
                     </ModalButton>
 
-                </div> 
+                </div>
 
 
                 <div className={headerStyles.div1}>
-                
+
                    <ModalButton buttonLabel="Log In" className={headerStyles.button} entryMessage="Log In">
 
-                    <form className={headerStyles.mainform} action="http://localhost/login/signin.php" method="post">  
+                    <form className={headerStyles.mainform} action="http://localhost/backend/signin.php" method="post">
                       <input className={headerStyles.form} type="text" placeholder="Username" name="username" required />
                       <br />
                       <input className={headerStyles.form} type="password" placeholder="Password" name="passwd" required />
@@ -65,11 +65,11 @@ const Header = () => {
 
                     </ModalButton>
 
-                </div>              
+                </div>
 
               </ModalButton>
             </Col>
-          
+
         </Row>
 
     </Container>

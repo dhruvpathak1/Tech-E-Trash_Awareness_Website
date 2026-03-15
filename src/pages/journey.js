@@ -1,12 +1,12 @@
 import React, {Component} from 'react';
 import Layout from "../components/layout"
 import journeyStyles from "../styles/journey.module.scss"
-import img1 from "../images/j1.png"
-import img2 from "../images/j2.png"
-import img3 from "../images/j22.png"
-import img4 from "../images/j23.png"
-import img5 from "../images/j3.jpeg"
-import img6 from "../images/j4.jpg"
+import img1 from "../images/content/j1.png"
+import img2 from "../images/content/j2.png"
+import img3 from "../images/content/j22.png"
+import img4 from "../images/content/j23.png"
+import img5 from "../images/content/j3.jpeg"
+import img6 from "../images/content/j4.jpg"
 import "../styles/journey.scss"
 import $ from "jquery"
 import { Helmet } from "react-helmet"
@@ -17,9 +17,9 @@ export default class App extends Component {
         var $window = $(window);
         $window.on('scroll resize', check_for_fade);
         $window.trigger('scroll');
-        function check_for_fade() { 
+        function check_for_fade() {
             var window_height = $window.height();
-            
+
             $.each($element, function (event) {
                 var $element = $(this);
                 var element_height = $element.outerHeight();
@@ -30,7 +30,7 @@ export default class App extends Component {
                 } else {
                     $element.removeClass("non-focus");
                 }
-        
+
             });
         };
     }

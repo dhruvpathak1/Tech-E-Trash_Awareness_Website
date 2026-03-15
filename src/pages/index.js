@@ -4,11 +4,11 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import indexStyles from "../styles/index.module.scss"
 import Cards from "../components/card"
 import { Container, Col, Row } from "reactstrap";
-import logo from "../images/logo.png"
-import vid from "../images/ewaste_intro2.mp4"
-import c1 from "../images/c1.png"
-import c2 from "../images/c2.png"
-import c3 from "../images/c3.png"
+import logo from "../images/logos/logo.png"
+import vid from "../images/content/ewaste_intro2.mp4"
+import c1 from "../images/content/c1.png"
+import c2 from "../images/content/c2.png"
+import c3 from "../images/content/c3.png"
 import { Helmet } from "react-helmet"
 
 
@@ -17,7 +17,7 @@ const IndexPage = () => (
           <Helmet title="Tech-E | Home" defer={false} />
   <div className={indexStyles.body}>
     <script src="//code.tidio.co/whyxv4noznqerfshwpri9o4bqr6qwwhx.js" async></script>
-    <div className={indexStyles.title}>       
+    <div className={indexStyles.title}>
     </div>
       <br />
       <br />
@@ -47,10 +47,10 @@ const IndexPage = () => (
             <Cards src={c1} title="Quick Fundraise" message="Your contribution used locally to help charitable causes and support the organization, Support."/>
         </Col>
         <Col sm={12} md={4}>
-            <Cards src={c2} title="Safe and Sustainable" message="Guaranteed that all of your universal waste management is performed safely and responsibly."/>       
+            <Cards src={c2} title="Safe and Sustainable" message="Guaranteed that all of your universal waste management is performed safely and responsibly."/>
         </Col>
         <Col sm={12} md={4}>
-            <Cards src={c3} title="Events" message="We work with non-profits, businesses, and other organizations to host community e-waste events."/>        
+            <Cards src={c3} title="Events" message="We work with non-profits, businesses, and other organizations to host community e-waste events."/>
         </Col>
       </Row>
 
